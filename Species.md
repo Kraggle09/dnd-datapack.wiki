@@ -11,7 +11,7 @@
 **Jump Height:** 92%  
 **Night Vision:** You can see in the dark  
 **Sword Proficiency:** You deal extra damage while wielding a sword  
-**Light Weakness (unimplemented #1):** You get occasional bouts of darkness while outside  
+**Light Weakness:** You get occasional bouts of darkness while outside (unimplemented, see [issue #1](https://github.com/Kraggle09/dnd-datapack/issues/1))  
 
 ### Hill Dwarf  
 **Size:** 69%  
