@@ -56,3 +56,44 @@
 **Speed:** 83%  
 **Jump Height:** 88%  
 **Lucky:** You have slightly better luck.  
+
+### Dragonborn (beta)
+**Size:** 105%  
+**Speed:** 100%  
+**Jump Height:** 102%  
+
+### Tiefling (beta)
+**Size:** 94%  
+**Speed:** 100%  
+**Jump Height:** 97%  
+**Fire Resistance**: You intermediately get fire resistance (overall equating to less fire damage taken)  
+
+### Half Elf (beta)
+**Size:** 94%  
+**Speed:** 100%  
+**Jump Height:** 97%  
+**Night Vision:** You can see in the dark.  
+
+### Half Orc (beta)
+**Size:** 97%  
+**Speed:** 100%  
+**Jump Height:** 100%  
+**Night Vision:** You can see in the dark.  
+
+### Orc (beta)
+**Size:** 100%  
+**Speed:** 100%  
+**Jump Height:** 100%  
+**Night Vision:** You can see in the dark.  
+
+### Aasimar (beta)
+**Size:** 93%  
+**Speed:** 100%  
+**Jump Height:** 95%  
+**Night Vision:** You can see in the dark.  
+**Wither Resistance:** Every 5 seconds, any wither effects are cleared. It happens on a regular interval, meaning that the amount of time you can be withered varies.  
+
+### Goliath (beta)
+**Size:** 119%  
+**Speed:** 100%  
+**Jump Height:** 104%  
