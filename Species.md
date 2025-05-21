@@ -1,5 +1,7 @@
 **Species marked with (beta) are only available in the latest Beta release**
 
+To see a height comparison, see [the gallery](https://github.com/Kraggle09/dnd-datapack/tree/main/gallery).
+
 ### Wood Elf  
 **Size:** 90%  
 **Speed:** 116%  
@@ -7,7 +9,7 @@
 **Night Vision:** You can see in the dark  
 **Sword Proficiency:** You deal extra damage while wielding a sword  
 
-### High Elf (beta)  
+### High Elf  
 **Size:** 90%  
 **Speed:** 100%  
 **Jump Height:** 97%  
@@ -30,7 +32,7 @@
 **Poison Resistance:** Every 5 seconds, any poison effects are cleared. It happens on a regular interval, meaning that the amount of time you can be poisoned varies.  
 **Axe Proficiency:** You deal extra damage while wielding an axe.  
 
-### Mountain Dwarf (beta)  
+### Mountain Dwarf  
 **Size:** 73%  
 **Speed:** 83%  
 **Jump Height:** 92%  
@@ -45,55 +47,55 @@
 **Poison Resistance:** Every 5 seconds, any poison effects are cleared. It happens on a regular interval, meaning that the amount of time you can be poisoned varies.  
 **Lucky:** You have slightly better luck.  
 
-### Lightfoot Halfling (beta)
+### Lightfoot Halfling
 **Size:** 50%  
 **Speed:** 83%  
 **Jump Height:** 85%  
 **Lucky:** You have slightly better luck.  
 
-### Gnome (beta)
+### Gnome
 **Size:** 55%  
 **Speed:** 83%  
 **Jump Height:** 87%  
 **Lucky:** You have slightly better luck.  
 
-### Dragonborn (beta)
+### Dragonborn
 **Size:** 104%  
 **Speed:** 100%  
 **Jump Height:** 101%  
 
-### Tiefling (beta)
+### Tiefling
 **Size:** 93%  
 **Speed:** 100%  
 **Jump Height:** 98%  
 **Fire Resistance**: You intermediately get fire resistance (overall equating to less fire damage taken)  
 
-### Half Elf (beta)
+### Half Elf
 **Size:** 93%  
 **Speed:** 100%  
 **Jump Height:** 98%  
 **Night Vision:** You can see in the dark.  
 
-### Half Orc (beta)
+### Half Orc
 **Size:** 96%  
 **Speed:** 100%  
 **Jump Height:** 99%  
 **Night Vision:** You can see in the dark.  
 
-### Orc (beta)
+### Orc
 **Size:** 100%  
 **Speed:** 100%  
 **Jump Height:** 100%  
 **Night Vision:** You can see in the dark.  
 
-### Aasimar (beta)
+### Aasimar
 **Size:** 93%  
 **Speed:** 100%  
 **Jump Height:** 98%  
 **Night Vision:** You can see in the dark.  
 **Wither Resistance:** Every 5 seconds, any wither effects are cleared. It happens on a regular interval, meaning that the amount of time you can be withered varies.  
 
-### Goliath (beta)
+### Goliath
 **Size:** 119%  
 **Speed:** 100%  
 **Jump Height:** 105%  
