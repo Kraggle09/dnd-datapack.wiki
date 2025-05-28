@@ -5,18 +5,59 @@ To see a height comparison, see [the gallery](https://github.com/Kraggle09/dnd-d
 Jump heights aren't documented, but are pretty self explanatory. Taller species will jump higher, while smaller species will jump shorter (and may not be able to jump up full blocks).
 
 
+## Elves
+### Dark/Drow Elf  
+**Size:** 83%  
+**Speed:** 100%  
+**Night Vision:** You can see in the dark  
+**Sword Proficiency:** You deal extra damage while wielding a sword  
+**Light Weakness:** You get occasional bouts of darkness while outside (unimplemented, see [issue #1](https://github.com/Kraggle09/dnd-datapack/issues/1)) 
+
+### High Elf  
+**Size:** 90%  
+**Speed:** 100%  
+**Night Vision:** You can see in the dark  
+**Sword Proficiency:** You deal extra damage while wielding a sword  
+
+### Wood Elf  
+**Size:** 90%  
+**Speed:** 116%  
+**Night Vision:** You can see in the dark  
+**Sword Proficiency:** You deal extra damage while wielding a sword  
+
+## Dwarves
+### Hill Dwarf  
+**Size:** 68%  
+**Speed:** 83%  
+**Night Vision:** You can see in the dark.  
+**Poison Resistance:** Every 5 seconds, any poison effects are cleared. It happens on a regular interval, meaning that the amount of time you can be poisoned varies.  
+**Axe Proficiency:** You deal extra damage while wielding an axe. 
+
+### Mountain Dwarf  
+**Size:** 73%  
+**Speed:** 83%  
+**Night Vision:** You can see in the dark.  
+**Poison Resistance:** Every 5 seconds, any poison effects are cleared. It happens on a regular interval, meaning that the amount of time you can be poisoned varies.  
+**Axe Proficiency:** You deal extra damage while wielding an axe.  
+
+## Halflings
+### Lightfoot Halfling
+**Size:** 50%  
+**Speed:** 83%  
+**Lucky:** You have slightly better luck. 
+
+### Stout Halfling
+**Size:** 50%  
+**Speed:** 83%  
+**Poison Resistance:** Every 5 seconds, any poison effects are cleared. It happens on a regular interval, meaning that the amount of time you can be poisoned varies.  
+**Lucky:** You have slightly better luck.  
+
+## Other Species
 ### Aasimar
 **Size:** 93%  
 **Speed:** 100%  
 **Night Vision:** You can see in the dark.  
 **Wither Resistance:** Every 5 seconds, any wither effects are cleared. It happens on a regular interval, meaning that the amount of time you can be withered varies.  
-
-### Dark/Drow Elf:  
-**Size:** 83%  
-**Speed:** 100%  
-**Night Vision:** You can see in the dark  
-**Sword Proficiency:** You deal extra damage while wielding a sword  
-**Light Weakness:** You get occasional bouts of darkness while outside (unimplemented, see [issue #1](https://github.com/Kraggle09/dnd-datapack/issues/1))  
 
 ### Dragonborn
 **Size:** 104%  
@@ -41,49 +82,12 @@ Jump heights aren't documented, but are pretty self explanatory. Taller species 
 **Speed:** 100%  
 **Night Vision:** You can see in the dark.
 
-### High Elf  
-**Size:** 90%  
-**Speed:** 100%  
-**Night Vision:** You can see in the dark  
-**Sword Proficiency:** You deal extra damage while wielding a sword  
-
-### Hill Dwarf  
-**Size:** 68%  
-**Speed:** 83%  
-**Night Vision:** You can see in the dark.  
-**Poison Resistance:** Every 5 seconds, any poison effects are cleared. It happens on a regular interval, meaning that the amount of time you can be poisoned varies.  
-**Axe Proficiency:** You deal extra damage while wielding an axe.  
-
-### Lightfoot Halfling
-**Size:** 50%  
-**Speed:** 83%  
-**Lucky:** You have slightly better luck. 
-
-### Mountain Dwarf  
-**Size:** 73%  
-**Speed:** 83%  
-**Night Vision:** You can see in the dark.  
-**Poison Resistance:** Every 5 seconds, any poison effects are cleared. It happens on a regular interval, meaning that the amount of time you can be poisoned varies.  
-**Axe Proficiency:** You deal extra damage while wielding an axe.  
-
 ### Orc
 **Size:** 100%  
 **Speed:** 100%  
 **Night Vision:** You can see in the dark. 
 
-### Stout Halfling
-**Size:** 50%  
-**Speed:** 83%  
-**Poison Resistance:** Every 5 seconds, any poison effects are cleared. It happens on a regular interval, meaning that the amount of time you can be poisoned varies.  
-**Lucky:** You have slightly better luck.  
-
 ### Tiefling
 **Size:** 93%  
 **Speed:** 100%  
 **Fire Resistance**: You intermediately get fire resistance (overall equating to less fire damage taken) 
-
-### Wood Elf  
-**Size:** 90%  
-**Speed:** 116%  
-**Night Vision:** You can see in the dark  
-**Sword Proficiency:** You deal extra damage while wielding a sword  
