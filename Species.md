@@ -13,11 +13,27 @@ Jump heights aren't documented, but are pretty self explanatory. Taller species 
 **Sword Proficiency:** You deal extra damage while wielding a sword  
 **Light Weakness:** You get occasional bouts of darkness while outside (unimplemented, see [issue #1](https://github.com/Kraggle09/dnd-datapack/issues/1)) 
 
+### Eladrin
+**Size:** 91%  
+**Speed:** 0.1%  
+
 ### High Elf  
 **Size:** 90%  
 **Speed:** 100%  
 **Night Vision:** You can see in the dark  
-**Sword Proficiency:** You deal extra damage while wielding a sword  
+**Sword Proficiency:** You deal extra damage while wielding a sword 
+
+### Sea Elf
+**Size:** 86%  
+**Speed:** 100%  
+**Swim Boost:** You swim faster (permanent dolphins grace)  
+**Water Breathing:** You can breathe underwater  
+
+### Shadar-Kai
+**Size:** 86%  
+**Speed:** 100%  
+**Wither Resistance:** Every 5 seconds, any wither effects are cleared. It happens on a regular interval, meaning that the amount of time you can be withered varies. 
+**Teleport:** Every day, you get a free ender pearl. 
 
 ### Wood Elf  
 **Size:** 90%  
@@ -26,6 +42,11 @@ Jump heights aren't documented, but are pretty self explanatory. Taller species 
 **Sword Proficiency:** You deal extra damage while wielding a sword  
 
 ## Dwarves
+### Duergar
+**Size:** 66%  
+**Speed:** 83%  
+**Light Weakness:** You get occasional bouts of darkness while outside (unimplemented, see [issue #1](https://github.com/Kraggle09/dnd-datapack/issues/1)) 
+
 ### Hill Dwarf  
 **Size:** 68%  
 **Speed:** 83%  
@@ -52,21 +73,58 @@ Jump heights aren't documented, but are pretty self explanatory. Taller species 
 **Poison Resistance:** Every 5 seconds, any poison effects are cleared. It happens on a regular interval, meaning that the amount of time you can be poisoned varies.  
 **Lucky:** You have slightly better luck.  
 
+## Gnome
+### (Forest) Gnome
+**Size:** 55%  
+**Speed:** 83%  
+**Lucky:** You have slightly better luck.  
+
+### Deep Gnome
+**Size:** 55%  
+**Speed:** 83%  
+
+## Genasi
+### Air Genasi
+**Size:** 93%  
+**Speed:** 100%  
+**Water Breathing:** You can breathe underwater  
+
+### Earth Genasi
+**Size:** 93%  
+**Speed:** 100%  
+
+### Fire Genasi
+**Size:** 93%  
+**Speed:** 100%  
+**Night Vision:** You can see in the dark.  
+**Fire Resistance**: You intermediately get fire resistance (overall equating to less fire damage taken) 
+
+### Water Genasi
+**Size:** 93%  
+**Speed:** 100%  
+**Swim Boost:** You swim faster (permanent dolphins grace)  
+**Water Breathing:** You can breathe underwater  
+
 ## Other Species
+### Aarakocra
+**Size:** 85%  
+**Speed:** 100%  
+
 ### Aasimar
 **Size:** 93%  
 **Speed:** 100%  
 **Night Vision:** You can see in the dark.  
 **Wither Resistance:** Every 5 seconds, any wither effects are cleared. It happens on a regular interval, meaning that the amount of time you can be withered varies.  
 
+### Bugbear
+**Size:** 116%  
+**Speed:** 100%  
+Night Vision
+
+
 ### Dragonborn
 **Size:** 104%  
 **Speed:** 100%  
-
-### Gnome
-**Size:** 55%  
-**Speed:** 83%  
-**Lucky:** You have slightly better luck.  
 
 ### Goliath
 **Size:** 119%  
