@@ -177,15 +177,60 @@ Jump heights aren't documented, but are pretty self explanatory. Taller species 
 ### Hobgoblin
 **Size:** 94%  
 **Speed:** 100%  
+**Night Vision:** You can see in the dark.
 
+### Kenku
+**Size:** 86%  
+**Speed:** 100%  
 
+### Kobold
+**Size:** 43%  
+**Speed:** 100%  
+**Night Vision:** You can see in the dark.
+
+### Lizardfolk
+**Size:** 94%  
+**Speed:** 100%  
+**Increased Breath**: You can hold your breath for longer
+**Swim Boost:** You swim faster (permanent dolphins grace)  
+
+### Minotaur
+**Size:** 101%  
+**Speed:** 100%  
 
 ### Orc
 **Size:** 100%  
 **Speed:** 100%  
 **Night Vision:** You can see in the dark. 
 
+### Satyr
+**Size:** 90%  
+**Speed:** 116%  
+**Jump Boost**: You can jump up 1.5 blocks.  
+
+### Tabaxi
+**Size:** 94%  
+**Speed:** 100%  
+Night vision
+
 ### Tiefling
 **Size:** 93%  
 **Speed:** 100%  
 **Fire Resistance**: You intermediately get fire resistance (overall equating to less fire damage taken) 
+
+### Tortle
+**Size:** 94%  
+**Speed:** 100%  
+**Increased Breath**: You can hold your breath for longer
+
+### Triton
+**Size:** 90%  
+**Speed:** 100%  
+**Swim Boost:** You swim faster (permanent dolphins grace)  
+**Water Breathing:** You can breathe underwater  
+
+### Yuan-Ti
+**Size:** 93%  
+**Speed:** 100%  
+**Night Vision:** You can see in the dark.  
+**Poison Immunity:** You cannot get poisoned
