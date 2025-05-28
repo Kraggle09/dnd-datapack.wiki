@@ -1,4 +1,4 @@
-**Species marked with (beta) are only available in the latest Beta release**
+**Species marked with Lite are available in both the Lite and Full versions, while all other species are only available in the Full version**
 
 To see a height comparison, see [the gallery](https://github.com/Kraggle09/dnd-datapack/tree/main/gallery).
 
@@ -24,21 +24,21 @@ Jump heights aren't documented, but are pretty self explanatory. Taller species 
 **Night Vision:** You can see in the dark  
 **Sword Proficiency:** You deal extra damage while wielding a sword 
 
-### Sea Elf
+### Sea Elf *Lite*
 **Size:** 86%  
 **Speed:** 100%  
 **Sword Proficiency:** You deal extra damage while wielding a sword 
 **Swim Boost:** You swim faster (permanent dolphins grace)  
 **Water Breathing:** You can breathe underwater  
 
-### Shadar-Kai
+### Shadar-Kai *Lite*
 **Size:** 86%  
 **Speed:** 100%  
 **Sword Proficiency:** You deal extra damage while wielding a sword 
 **Wither Resistance:** Every 5 seconds, any wither effects are cleared. It happens on a regular interval, meaning that the amount of time you can be withered varies. 
 **Teleport:** Every day, you get a free ender pearl. 
 
-### Wood Elf  
+### Wood Elf *Lite*
 **Size:** 90%  
 **Speed:** 116%  
 **Night Vision:** You can see in the dark  
@@ -58,7 +58,7 @@ Jump heights aren't documented, but are pretty self explanatory. Taller species 
 **Poison Resistance:** Every 5 seconds, any poison effects are cleared. It happens on a regular interval, meaning that the amount of time you can be poisoned varies.  
 **Axe Proficiency:** You deal extra damage while wielding an axe. 
 
-### Mountain Dwarf  
+### Mountain Dwarf *Lite*
 **Size:** 73%  
 **Speed:** 83%  
 **Night Vision:** You can see in the dark.  
@@ -71,17 +71,16 @@ Jump heights aren't documented, but are pretty self explanatory. Taller species 
 **Speed:** 83%  
 **Lucky:** You have slightly better luck. 
 
-### Stout Halfling
+### Stout Halfling *Lite*
 **Size:** 50%  
 **Speed:** 83%  
 **Poison Resistance:** Every 5 seconds, any poison effects are cleared. It happens on a regular interval, meaning that the amount of time you can be poisoned varies.  
 **Lucky:** You have slightly better luck.  
 
 ## Gnome
-### (Forest) Gnome
+### (Forest) Gnome *Lite*
 **Size:** 55%  
 **Speed:** 83%  
-**Lucky:** You have slightly better luck.  
 
 ### Deep Gnome
 **Size:** 55%  
@@ -97,7 +96,7 @@ Jump heights aren't documented, but are pretty self explanatory. Taller species 
 **Size:** 93%  
 **Speed:** 100%  
 
-### Fire Genasi
+### Fire Genasi *Lite*
 **Size:** 93%  
 **Speed:** 100%  
 **Night Vision:** You can see in the dark.  
@@ -114,7 +113,7 @@ Jump heights aren't documented, but are pretty self explanatory. Taller species 
 **Size:** 85%  
 **Speed:** 100%  
 
-### Aasimar
+### Aasimar *Lite*
 **Size:** 93%  
 **Speed:** 100%  
 **Night Vision:** You can see in the dark.  
@@ -125,7 +124,7 @@ Jump heights aren't documented, but are pretty self explanatory. Taller species 
 **Speed:** 100%  
 **Night Vision:** You can see in the dark.  
 
-### Centaur
+### Centaur *Lite*
 **Size:** 119%  
 **Speed:** 133%  
 
@@ -133,11 +132,11 @@ Jump heights aren't documented, but are pretty self explanatory. Taller species 
 **Size:** 104%  
 **Speed:** 100%  
 
-### Fairy
+### Fairy *Lite*
 **Size:** 33%  
 **Speed:** 100%  
 
-### Firbolg
+### Firbolg *Lite*
 **Size:** 120%  
 **Speed:** 100%  
 
@@ -155,7 +154,7 @@ Jump heights aren't documented, but are pretty self explanatory. Taller species 
 **Speed:** 100%  
 **Night Vision:** You can see in the dark.   
 
-### Goliath
+### Goliath *Lite*
 **Size:** 119%  
 **Speed:** 100%  
 
@@ -164,12 +163,13 @@ Jump heights aren't documented, but are pretty self explanatory. Taller species 
 **Speed:** 100%  
 **Night Vision:** You can see in the dark. 
 
-### Half Orc
+### Half Orc *Lite*
 **Size:** 96%  
 **Speed:** 100%  
 **Night Vision:** You can see in the dark.
+**Damage bonus at low health:** When you are at 3 or less hearts, you deal extra damage.
 
-### Harengon
+### Harengon *Lite*
 **Size:** 66%  
 **Speed:** 100%  
 **Jump Boost**: You can jump up 2 blocks
@@ -188,7 +188,7 @@ Jump heights aren't documented, but are pretty self explanatory. Taller species 
 **Speed:** 100%  
 **Night Vision:** You can see in the dark.
 
-### Lizardfolk
+### Lizardfolk *Lite*
 **Size:** 94%  
 **Speed:** 100%  
 **Increased Breath**: You can hold your breath for longer
@@ -203,7 +203,7 @@ Jump heights aren't documented, but are pretty self explanatory. Taller species 
 **Speed:** 100%  
 **Night Vision:** You can see in the dark. 
 
-### Satyr
+### Satyr *Lite*
 **Size:** 90%  
 **Speed:** 116%  
 **Jump Boost**: You can jump up 1.5 blocks.  
@@ -213,7 +213,7 @@ Jump heights aren't documented, but are pretty self explanatory. Taller species 
 **Speed:** 100%  
 Night vision
 
-### Tiefling
+### Tiefling *Lite*
 **Size:** 93%  
 **Speed:** 100%  
 **Fire Resistance**: You intermediately get fire resistance (overall equating to less fire damage taken) 
@@ -223,13 +223,13 @@ Night vision
 **Speed:** 100%  
 **Increased Breath**: You can hold your breath for longer
 
-### Triton
+### Triton *Lite*
 **Size:** 90%  
 **Speed:** 100%  
 **Swim Boost:** You swim faster (permanent dolphins grace)  
 **Water Breathing:** You can breathe underwater  
 
-### Yuan-Ti
+### Yuan-Ti *Lite*
 **Size:** 93%  
 **Speed:** 100%  
 **Night Vision:** You can see in the dark.  
