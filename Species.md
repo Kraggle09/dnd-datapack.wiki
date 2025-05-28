@@ -16,6 +16,7 @@ Jump heights aren't documented, but are pretty self explanatory. Taller species 
 ### Eladrin
 **Size:** 91%  
 **Speed:** 0.1%  
+**Sword Proficiency:** You deal extra damage while wielding a sword 
 
 ### High Elf  
 **Size:** 90%  
@@ -26,12 +27,14 @@ Jump heights aren't documented, but are pretty self explanatory. Taller species 
 ### Sea Elf
 **Size:** 86%  
 **Speed:** 100%  
+**Sword Proficiency:** You deal extra damage while wielding a sword 
 **Swim Boost:** You swim faster (permanent dolphins grace)  
 **Water Breathing:** You can breathe underwater  
 
 ### Shadar-Kai
 **Size:** 86%  
 **Speed:** 100%  
+**Sword Proficiency:** You deal extra damage while wielding a sword 
 **Wither Resistance:** Every 5 seconds, any wither effects are cleared. It happens on a regular interval, meaning that the amount of time you can be withered varies. 
 **Teleport:** Every day, you get a free ender pearl. 
 
@@ -45,6 +48,7 @@ Jump heights aren't documented, but are pretty self explanatory. Taller species 
 ### Duergar
 **Size:** 66%  
 **Speed:** 83%  
+**Axe Proficiency:** You deal extra damage while wielding an axe. 
 **Light Weakness:** You get occasional bouts of darkness while outside (unimplemented, see [issue #1](https://github.com/Kraggle09/dnd-datapack/issues/1)) 
 
 ### Hill Dwarf  
@@ -119,12 +123,37 @@ Jump heights aren't documented, but are pretty self explanatory. Taller species 
 ### Bugbear
 **Size:** 116%  
 **Speed:** 100%  
-Night Vision
+**Night Vision:** You can see in the dark.  
 
+### Centaur
+**Size:** 119%  
+**Speed:** 133%  
 
 ### Dragonborn
 **Size:** 104%  
 **Speed:** 100%  
+
+### Fairy
+**Size:** 33%  
+**Speed:** 100%  
+
+### Firbolg
+**Size:** 120%  
+**Speed:** 100%  
+
+### Githyanki
+**Size:** 100%  
+**Speed:** 100%  
+**Sword Proficiency:** You deal extra damage while wielding a sword  
+
+### Githzerai
+**Size:** 98%  
+**Speed:** 100%  
+
+### Goblin
+**Size:** 65%  
+**Speed:** 100%  
+**Night Vision:** You can see in the dark.   
 
 ### Goliath
 **Size:** 119%  
@@ -139,6 +168,17 @@ Night Vision
 **Size:** 96%  
 **Speed:** 100%  
 **Night Vision:** You can see in the dark.
+
+### Harengon
+**Size:** 66%  
+**Speed:** 100%  
+**Jump Boost**: You can jump up 2 blocks
+
+### Hobgoblin
+**Size:** 94%  
+**Speed:** 100%  
+
+
 
 ### Orc
 **Size:** 100%  
