@@ -10,3 +10,5 @@ The new 2024 rules also change a few things relating to the stats of Species, in
 Honestly, I don't care enough to re-define how I convert things. I already have a well-made cheat-sheet for converting, and remaking that would be a pain.
 
 Because of these reasons, I will be sticking to the 5e rules (at least for the time being). I will need to guesstimate a few things (i.e. speed for Deep Gnomes is technically 30 ft, but I'm doing 25 ft for greater consistency with 2014 rules), but generally this will make things better for this datapack.
+
+I will also be using the older rules for species that appeared in MoM, since that book started introducing the balancing changes that came with the 2024 rules.
