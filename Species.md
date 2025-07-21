@@ -6,12 +6,12 @@ Jump heights aren't documented, but are pretty self explanatory. Taller species 
 
 
 ## Elves
-### Dark/Drow Elf  
+### Dark/Drow Elf [Lite] 
 **Size:** 83%  
 **Speed:** 100%  
 **Night Vision:** You can see in the dark  
 **Sword Proficiency:** You deal extra damage while wielding a sword  
-**Light Weakness:** You get occasional bouts of darkness while outside (unimplemented, see [issue #1](https://github.com/Kraggle09/dnd-datapack/issues/1)) 
+**Light Weakness:** You get occasional bouts of darkness while outside
 
 ### Eladrin
 **Size:** 91%  
@@ -49,7 +49,7 @@ Jump heights aren't documented, but are pretty self explanatory. Taller species 
 **Size:** 66%  
 **Speed:** 83%  
 **Axe Proficiency:** You deal extra damage while wielding an axe. 
-**Light Weakness:** You get occasional bouts of darkness while outside (unimplemented, see [issue #1](https://github.com/Kraggle09/dnd-datapack/issues/1)) 
+**Light Weakness:** You get occasional bouts of darkness while outside
 
 ### Hill Dwarf  
 **Size:** 68%  
@@ -218,10 +218,11 @@ Night vision
 **Speed:** 100%  
 **Fire Resistance**: You intermediately get fire resistance (overall equating to less fire damage taken) 
 
-### Tortle
+### Tortle [Lite]
 **Size:** 94%  
 **Speed:** 100%  
-**Increased Breath**: You can hold your breath for longer
+**Increased Breath**: You can hold your breath for longer  
+**Natural Armor**: You permanently have natural armor in your chest/leg slots equivalent to iron chestplate/leggings  
 
 ### Triton [Lite]
 **Size:** 90%  
