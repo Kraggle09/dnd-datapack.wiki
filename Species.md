@@ -1,6 +1,6 @@
 **Species marked with [Lite] are available in both the Lite and Full versions, while all other species are only available in the Full version**
 
-To see a height comparison, see [the gallery](https://github.com/Kraggle09/dnd-datapack/tree/main/gallery).
+To see a height comparison, see [this chart](https://www.heightcomparison.com/?share=1tFqqMQA3ej5MaONeoqez).
 
 Jump heights aren't documented, but are pretty self explanatory. Taller species will jump higher, while smaller species will jump shorter (and may not be able to jump up full blocks).
 
