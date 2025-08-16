@@ -5,7 +5,6 @@
 3. Choose an option from the list
     - Hover over the options to see their traits
     - Some species have subpages for their subtypes
-4. Allow running the command (commands may need to be enabled)
 5. Your species will be activated
 ### Option 2: Command
 1. Run `/function dnd:species/[NAME]`
@@ -33,6 +32,8 @@
 4. Your species will be reset
 
 ## FAQ
+**Why does it say it’s running a command when I use the UI?**  
+This is because the UI is really just a skin for the commands, so when you click an option, it runs a command.  
 **Can I switch my species after I've already chosen one?**  
 Yes, just choose a new species and it'll switch (no, the traits don't stack).  
 **Do I have to reset my species manually before switching to a new one?**  
