@@ -1,6 +1,5 @@
 - Welcome to the wiki
 - Getting started
-  - Installing the pack
   - [Choosing a species](https://github.com/Kraggle09/dnd-datapack/wiki/Choosing-a-Species)
   - [Enabling cheats](https://github.com/Kraggle09/dnd-datapack/wiki/Enabling-Cheats)
 - Specifics
