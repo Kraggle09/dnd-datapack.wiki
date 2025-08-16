@@ -5,7 +5,7 @@
 3. Choose an option from the list
     - Hover over the options to see their traits
     - Some species have subpages for their subtypes
-4. Allow running the command (cheats may need to be enabled)
+4. Allow running the command (commands may need to be enabled)
 5. Your species will be activated
 ### Option 2: Command
 1. Run `/function dnd:species/[NAME]`
