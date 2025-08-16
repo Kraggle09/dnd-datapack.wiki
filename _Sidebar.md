@@ -8,5 +8,5 @@
   - Ability scores
   - Cheats
 - Information
-  - 2024 rules
+  - [2024 rules](https://github.com/Kraggle09/dnd-datapack/wiki/2024-Rules)
   - Different types of builds
