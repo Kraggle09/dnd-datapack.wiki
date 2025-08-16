@@ -34,8 +34,8 @@
 
 ## FAQ
 **Can I switch my species after I've already chosen one?**  
-Yes, just choose a new species and it'll switch (no, the traits don't stack).
+Yes, just choose a new species and it'll switch (no, the traits don't stack).  
 **Why can't I activate the Tortle while wearing armor?**  
-Tortles can't wear armor, but they do have natural armor.
+Tortles can't wear armor, but they do have natural armor.  
 **Can you add [species]?**  
-If you want me to add a new species, please open a feature request in the issues page (Use the species template).
+If you want me to add a new species, please open a feature request in the issues page (Use the species template).  
