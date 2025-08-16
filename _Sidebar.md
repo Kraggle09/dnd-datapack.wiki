@@ -1,1 +1,12 @@
-Test
+- Welcome to the wiki
+- Getting started
+  - Installing the pack
+  - Choosing a species
+  - Enabling cheats
+- Specifics
+  - Species
+  - Ability scores
+  - Cheats
+- Information
+  - 2024 rules
+  - Different types of builds
