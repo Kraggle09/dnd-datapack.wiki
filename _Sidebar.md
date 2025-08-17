@@ -3,7 +3,7 @@
   - [Choosing a species](https://github.com/Kraggle09/dnd-datapack/wiki/Choosing-a-Species)
   - [Enabling cheats](https://github.com/Kraggle09/dnd-datapack/wiki/Enabling-Cheats)
 - Specifics
-  - Species
+  - [Species](https://github.com/Kraggle09/dnd-datapack/wiki/species)
     - Traits
     - Abilities
   - Ability scores
