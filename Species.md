@@ -196,7 +196,7 @@ Abilities: Healing Hands
 Size: 116%  
 Speed: 100%  
 Ability Scores: STR: +2, DEX: +1  
-Traits: Night Vision Longer Attack Reach  
+Traits: Night Vision, Longer Attack Reach  
 Abilities: N/A  
 
 **Centaur**  
