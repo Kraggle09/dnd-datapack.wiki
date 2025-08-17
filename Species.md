@@ -1,5 +1,7 @@
 **This page lists all of the traits for every species in this pack. If you want a more concise summary, the hover text in the species menu lists all the important traits.**  
 
+**All percentages are of the base Minecraft stats, not the base Human stats**  
+
 **NAME**  
 Size:   
 Speed:   
@@ -182,6 +184,150 @@ Ability Scores: WIS: +2, DEX: +1
 Traits: Night Vision  
 Abilities: Shift (Wildhunt)  
 
+### Other Species
+**Aarakocra**  
+Size: 85%  
+Speed: 83%  
+Ability Scores: DEX: +2, WIS: +1  
+Traits: Higher Attack Damage  
+Abilities: None  
+
+**Aasimar**  
+Size: 93%  
+Speed: 100%  
+Ability Scores: CHA: +2, CON: +1, STR: +1  
+Traits: Night Vision, Resistance to Wither Damage  
+Abilities: Healing Hands  
+
+**Bugbear**  
+Size: 116%  
+Speed: 100%  
+Ability Scores: STR: +2, DEX: +1  
+Traits: Night Vision Longer Attack Reach  
+Abilities: N/A  
+
+**Centaur**  
+Size: 119%  
+Speed: 133%  
+Ability Scores: STR: +2, WIS: +1  
+Traits: Higher Attack Damage  
+Abilities: N/A  
+
+**Dragonborn**  
+Size: 104%  
+Speed: 100%  
+Ability Scores: STR: +2, CHA: +1  
+Traits: N/A  
+Abilities: N/A  
+
+**Fairy**  
+Size: 33%  
+Speed: 100%  
+Ability Scores: DEX: +2, CHA: +1  
+Traits: N/A  
+Abilities: N/A  
+
+**Firbolg**  
+Size: 120%  
+Speed: 100%  
+Ability Scores: WIS: +2, STR: +1  
+Traits: N/A  
+Abilities: Temporary Invisibility  
+
+**Goblin**  
+Size: 65%  
+Speed: 100%  
+Ability Scores: DEX: +2, CON: +1  
+Traits: Night Vision  
+Abilities: N/A  
+
+**Goliath**  
+Size: 119%  
+Speed: 100%  
+Ability Scores: STR: +2, CON: +1  
+Traits: Natural Armor (Variant A)  
+Abilities: N/A  
+
+**Half-Elf**  
+Size: 93%  
+Speed: 100%  
+Ability Scores: CHA: +2, SR: +1, DEX: +1  
+Traits: Night Vision  
+Abilities: N/A  
+
+**Half-Orc**  
+Size: 96%  
+Speed: 100%  
+Ability Scores: STR: +2, CON: +1  
+Traits: Night Vision, Extra Damage at Low Health  
+Abilities: N/A  
+
+**Harengon**  
+Size: 66%  
+Speed: 100%  
+Ability Scores: DEX: +2, WIS: +1  
+Traits: Very High Jump Height  
+Abilities: N/A  
+
+**Hobgoblin**  
+Size: 94%  
+Speed: 100%  
+Ability Scores: CON: +2, WIS: +1  
+Traits: Night Vision  
+Abilities: N/A  
+
+**Human**  
+Size: 94%  
+Speed: 100%  
+Ability Scores: All scores: +1  
+Traits: N/A  
+Abilities: N/A  
+
+**Kenku**  
+Size: 86%  
+Speed: 100%  
+Ability Scores: DEX: +2, WIS: +1  
+Traits: N/A  
+Abilities: N/A  
+
+**Kobold**  
+Size: 43%  
+Speed: 100%  
+Ability Scores: DEX: +2  
+Traits: Night Vision, Light Weakness  
+Abilities: N/A  
+
+**Lizardfolk**  
+Size: 94%  
+Speed: 100%  
+Ability Scores: CON: +2, WIS: +1  
+Traits: Longer Breath, Swim Boost, Higher Attack Damage, Natural Armor (Variant B)  
+Abilities: N/A  
+
+**Minotaur**  
+Size: 101%  
+Speed: 100%  
+Ability Scores: STR: +2, CON: +1  
+Traits: Much Higher Attack Damage  
+Abilities: N/A  
+
+**Orc**  
+Size: 100%  
+Speed: 100%  
+Ability Scores: STR: +2, CON: +1  
+Traits: Night Vision  
+Abilities: Speed Boost (Long)  
+
+**Satyr**  
+Size: 90%  
+Speed: 116%  
+Ability Scores: CHA: +2, DEX: +1  
+Traits: Higher Jump Height, Higher Attack Damage  
+Abilities: N/A  
+
+
 ### FAQ:
 **What's the difference between Ability Scores, Traits, and Abilities?**  
 Ability Scores are stat boosts not directly tied to your species, Traits are passive boosts that are always active (and directly tied to your species), and Abilities are actions you can choose to do.  
+**What do these traits do?**  
+Look at the dedicated traits page.  
