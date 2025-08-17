@@ -356,5 +356,5 @@ Abilities: N/A
 ### FAQ:
 **What's the difference between Ability Scores, Traits, and Abilities?**  
 Ability Scores are stat boosts not directly tied to your species, Traits are passive boosts that are always active (and directly tied to your species), and Abilities are actions you can choose to do.  
-**What do these traits do?**  
-Look at the dedicated traits page.  
+**What do these traits/abilities do?**  
+Look at the dedicated traits/abilities pages.  
