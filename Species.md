@@ -301,7 +301,7 @@ Abilities: N/A
 Size: 94%  
 Speed: 100%  
 Ability Scores: CON: +2, WIS: +1  
-Traits: Longer Breath, Swim Boost, Higher Attack Damage, Natural Armor (Variant B)  
+Traits: Long Breath, Swim Boost, Higher Attack Damage, Natural Armor (Variant B)  
 Abilities: N/A  
 
 **Minotaur**  
@@ -325,6 +325,40 @@ Ability Scores: CHA: +2, DEX: +1
 Traits: Higher Jump Height, Higher Attack Damage  
 Abilities: N/A  
 
+**Tabaxi**  
+Size: 94%  
+Speed: 100%  
+Ability Scores: DEX: +2, CHA: +1  
+Traits: Night Vision, Higher Attack Damage  
+Abilities: Speed Boost (Short)  
+
+**Tiefling**  
+Size: 93%  
+Speed: 100%  
+Ability Scores: CHA: +2, INT: +1  
+Traits: Night Vision, Resistance to Fire Damage  
+Abilities: N/A  
+
+**Tortle**  
+Size: 94%  
+Speed: 100%  
+Ability Scores: STR: +2, WIS: +1  
+Traits: Natural Armor (Variant C), Higher Attack Damage, Very Long Breath  
+Abilities: N/A  
+
+**Triton**  
+Size: 90%  
+Speed: 100%  
+Ability Scores: STR: +1, CON: +1, CHA: +1  
+Traits: Water Breathing, Swim Boost  
+Abilities: N/A  
+
+**Yuan-Ti**  
+Size: 93%  
+Speed: 100%  
+Ability Scores: CHA: +1, INT: +1  
+Traits: Night Vision, Poison Immunity  
+Abilities: N/A  
 
 ### FAQ:
 **What's the difference between Ability Scores, Traits, and Abilities?**  
