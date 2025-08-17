@@ -64,7 +64,7 @@ Abilities: N/A
 Size: 91%  
 Speed: 100%  
 Ability Scores: DEX: +2, CON: +1  
-Traits: Night Vision, Sword Proficiency, Faster Sleep, Wither Resistance  
+Traits: Night Vision, Sword Proficiency, Faster Sleep, Resistance to Wither Damage  
 Abilities: Teleport  
 
 ### Gnome
