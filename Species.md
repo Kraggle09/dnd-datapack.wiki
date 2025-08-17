@@ -2,13 +2,6 @@
 
 **All percentages are of the base Minecraft stats, not the base Human stats**  
 
-**NAME**  
-Size:   
-Speed:   
-Ability Scores:   
-Traits:   
-Abilities:   
-
 ### Dwarves
 **Hill Dwarf**  
 Size: 68%  
