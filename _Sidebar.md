@@ -4,7 +4,7 @@
   - [Enabling cheats](https://github.com/Kraggle09/dnd-datapack/wiki/Enabling-Cheats)
 - Specifics
   - [Species](https://github.com/Kraggle09/dnd-datapack/wiki/species)
-    - Traits
+    - [Traits](https://github.com/Kraggle09/dnd-datapack/wiki/Traits)
     - Abilities
   - Ability scores
   - Cheats
