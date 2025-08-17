@@ -1,4 +1,4 @@
-- Welcome to the wiki
+- [Home](https://github.com/Kraggle09/dnd-datapack/wiki)
 - Getting started
   - [Choosing a species](https://github.com/Kraggle09/dnd-datapack/wiki/Choosing-a-Species)
   - [Enabling cheats](https://github.com/Kraggle09/dnd-datapack/wiki/Enabling-Cheats)
