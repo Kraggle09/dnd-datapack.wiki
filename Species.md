@@ -315,7 +315,7 @@ Abilities: Speed Boost (Long)
 Size: 90%  
 Speed: 116%  
 Ability Scores: CHA: +2, DEX: +1  
-Traits: Higher Jump Height, Higher Attack Damage  
+Traits: High Jump Height, Higher Attack Damage  
 Abilities: N/A  
 
 **Tabaxi**  
