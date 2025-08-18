@@ -2,6 +2,8 @@
 
 **All percentages are of the base Minecraft stats, not the base Human stats**  
 
+**For a height comparison, see [this link](https://www.heightcomparison.com/?share=1tFqqMQA3ej5MaONeoqez).**  
+
 ### Dwarves
 **Hill Dwarf**  
 Size: 68%  
