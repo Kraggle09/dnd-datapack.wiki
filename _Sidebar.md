@@ -7,7 +7,7 @@
     - [Traits](https://github.com/Kraggle09/dnd-datapack/wiki/Traits)
     - [Abilities](https://github.com/Kraggle09/dnd-datapack/wiki/Abilities)
   - Ability scores
-  - Cheats
+  - [Cheats](https://github.com/Kraggle09/dnd-datapack/wiki/Cheats)
 - Information
   - [2024 Rules](https://github.com/Kraggle09/dnd-datapack/wiki/2024-Rules)
   - [Different Types of Releases](https://github.com/Kraggle09/dnd-datapack/wiki/Different-Types-of-Releases)
