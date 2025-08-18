@@ -1,7 +1,7 @@
 - [Home](https://github.com/Kraggle09/dnd-datapack/wiki)
 - Getting started
-  - [Choosing a species](https://github.com/Kraggle09/dnd-datapack/wiki/Choosing-a-Species)
-  - [Enabling cheats](https://github.com/Kraggle09/dnd-datapack/wiki/Enabling-Cheats)
+  - [Choosing a Species](https://github.com/Kraggle09/dnd-datapack/wiki/Choosing-a-Species)
+  - [Enabling Cheats](https://github.com/Kraggle09/dnd-datapack/wiki/Enabling-Cheats)
 - Specifics
   - [Species](https://github.com/Kraggle09/dnd-datapack/wiki/species)
     - [Traits](https://github.com/Kraggle09/dnd-datapack/wiki/Traits)
@@ -9,5 +9,5 @@
   - Ability scores
   - Cheats
 - Information
-  - [2024 rules](https://github.com/Kraggle09/dnd-datapack/wiki/2024-Rules)
-  - Different types of builds
+  - [2024 Rules](https://github.com/Kraggle09/dnd-datapack/wiki/2024-Rules)
+  - [Different Types of Releases](https://github.com/Kraggle09/dnd-datapack/wiki/Different-Types-of-Releases)
